@@ -1,0 +1,18 @@
+# Build artifacts
+bin/
+obj/
+
+# IDE files
+.vs/
+*.user
+*.suo
+*.vsidx
+
+# macOS
+.DS_Store
+
+# Sensitive files
+*.env
+*credentials*
+*secret*
+*token*
